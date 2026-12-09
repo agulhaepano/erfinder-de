@@ -464,5 +464,5 @@ document.addEventListener('mouseout',function(e){if(!e.relatedTarget&&e.clientY<
 var lastY=window.scrollY,lastT=Date.now();
 window.addEventListener('scroll',function(){var y=window.scrollY,t=Date.now();if(y>800&&lastY-y>250&&t-lastT<300)open();lastY=y;lastT=t;},{passive:true});
 })();
-<\/script>
+</script>
 </div>
