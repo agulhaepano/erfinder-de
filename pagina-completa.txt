@@ -1,0 +1,468 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&amp;display=swap">
+<style>
+.sb{--v:#5b3df5;--v-soft:#f1edff;--y:#ffd84d;--y-dark:#e6a800;--navy:#211936;--ink:#211936;--soft:#6a6478;--line:#e9e3f2;--g:#1c9d68;--g-soft:#eafbf3;--red:#e5484d;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);line-height:1.5;background:#fffdf8;overflow-x:hidden}
+.sb *{box-sizing:border-box}
+.sb img{max-width:100%;display:block}
+.sb h1,.sb h2,.sb h3{margin:0;font-weight:900;letter-spacing:-.02em;color:var(--navy);line-height:1.18}
+.sb p{margin:0}
+.sb .w{max-width:560px;margin:0 auto;padding:0 16px}
+.sb section{padding:22px 0}
+.sb .alt{background:#f8f5ff}
+.sb .t2{font-size:23px;text-align:center;margin-bottom:16px}
+.sb .t2 em{font-style:normal;color:var(--v)}
+
+.sb .promesa{padding:22px 0 8px;background:radial-gradient(circle at 10% 0%,rgba(255,216,77,.35),transparent 40%),radial-gradient(circle at 95% 10%,rgba(91,61,245,.15),transparent 40%)}
+.sb .promesa h1{font-size:29px;font-weight:800;line-height:1.16;text-align:center}
+.sb .num{color:#fff;background:var(--v);border-radius:10px;padding:0 .2em;white-space:nowrap}
+.sb .emo{background:linear-gradient(transparent 58%,rgba(255,216,77,.95) 0);padding:0 .05em}
+
+.sb .producto{padding:10px 0 6px}
+.sb .producto img{width:100%;max-width:400px;height:auto;margin:0 auto;object-fit:contain;border-radius:16px;box-shadow:0 18px 40px rgba(33,25,54,.22)}
+
+.sb .dolores ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.sb .dolores li{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid #f6d6d8;border-left:5px solid var(--red);border-radius:14px;padding:14px;font-size:16px;font-weight:700;line-height:1.35;box-shadow:0 6px 16px rgba(33,25,54,.06)}
+.sb .dolores li i{font-style:normal;flex:0 0 26px;height:26px;border-radius:50%;background:#fdecec;color:var(--red);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:14px}
+.sb .dolores b{color:var(--red)}
+
+.sb .persona img{width:100%;height:auto;object-fit:contain;border-radius:18px;box-shadow:0 16px 36px rgba(33,25,54,.18)}
+.sb .persona p{margin-top:16px;text-align:center;font-size:21px;font-weight:800;line-height:1.3;color:var(--navy)}
+.sb .persona p span{color:var(--v)}
+
+.sb .benef ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.sb .benef li{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid #cdeedd;border-left:5px solid var(--g);border-radius:14px;padding:14px;font-size:16px;font-weight:600;line-height:1.4;box-shadow:0 6px 16px rgba(33,25,54,.06)}
+.sb .benef li i{font-style:normal;flex:0 0 26px;height:26px;border-radius:50%;background:var(--g);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:14px}
+.sb .benef b{color:var(--g);font-weight:800}
+
+.sb .visor .sub{text-align:center;font-size:14.5px;color:var(--soft);margin:-8px 0 14px}
+.sb .vtrack{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:4px 16px 14px;margin:0 -16px;scrollbar-width:none}
+.sb .vtrack::-webkit-scrollbar{display:none}
+.sb .vtrack figure{flex:0 0 74%;max-width:300px;margin:0;scroll-snap-align:center}
+.sb .vtrack img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#fff;box-shadow:0 10px 22px rgba(33,25,54,.14)}
+.sb .vdots{display:flex;justify-content:center;gap:6px;margin-top:2px}
+.sb .vdots i{width:7px;height:7px;border-radius:50%;background:#d8d1ea}
+.sb .vdots i.on{background:var(--v);width:18px;border-radius:6px}
+.sb .vhint{text-align:center;font-size:13px;font-weight:700;color:var(--v);margin-top:8px}
+
+.sb .app{background:linear-gradient(180deg,#211936 0%,#2d2150 100%);color:#fff}
+.sb .app .chip{display:block;width:max-content;margin:0 auto 10px;background:var(--y);color:#000;font-weight:900;font-size:12px;letter-spacing:.06em;padding:6px 12px;border-radius:999px}
+.sb .app h2{color:#fff;font-size:24px;text-align:center;margin-bottom:6px}
+.sb .app h2 em{font-style:normal;color:var(--y)}
+.sb .app .sub{text-align:center;font-size:15px;color:rgba(255,255,255,.8);margin-bottom:14px}
+.sb .app img{width:100%;height:auto;border-radius:16px;margin-bottom:14px}
+.sb .app ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.sb .app li{display:flex;gap:10px;align-items:flex-start;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:11px 12px;font-size:15px;line-height:1.38}
+.sb .app li b{color:var(--y)}
+.sb .app .nota{text-align:center;font-size:13.5px;color:rgba(255,255,255,.85);margin-top:12px}
+.sb .app .nota b{color:var(--y)}
+
+.sb .ficha{background:#fff;border:2px solid var(--line);border-radius:20px;padding:16px;box-shadow:0 14px 34px rgba(33,25,54,.10)}
+.sb .ficha .por-dentro{width:100%;height:auto;object-fit:contain;margin:0 auto 12px}
+.sb .ficha h2{font-size:22px;margin-bottom:8px}
+.sb .precio{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:4px}
+.sb .precio .ahora{font-size:30px;font-weight:900;color:var(--ink)}
+.sb .precio del{font-size:17px;color:#a9a3b5}
+.sb .precio .off{background:var(--red);color:#fff;font-weight:800;font-size:13px;padding:3px 9px;border-radius:7px}
+.sb .incluye{list-style:none;margin:12px 0 4px;padding:0;display:grid;gap:6px}
+.sb .incluye li{font-size:15px;font-weight:700;display:flex;gap:8px;align-items:flex-start;line-height:1.35}
+.sb .btn{display:flex;align-items:center;justify-content:center;width:100%;padding:17px 14px;margin:26px 0 10px;border-radius:14px;background:var(--y);color:#000;font-weight:900;font-size:18px;text-decoration:none;box-shadow:0 6px 0 var(--y-dark);animation:erfPulse 1.6s ease-in-out infinite;text-align:center}
+.sb .btn:active{transform:translateY(3px);box-shadow:0 3px 0 var(--y-dark)}
+@keyframes erfPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+@media (prefers-reduced-motion:reduce){.sb .btn{animation:none}}
+.sb .seguro{text-align:center;font-size:12.5px;color:var(--soft);margin-bottom:12px}
+.sb .gar{border:1px solid var(--line);border-radius:12px;margin:0 0 12px;background:#fbfaff}
+.sb .gar summary{list-style:none;cursor:pointer;padding:12px 14px;font-weight:800;font-size:15px;display:flex;justify-content:space-between;align-items:center}
+.sb .gar summary::-webkit-details-marker{display:none}
+.sb .gar summary:after{content:"+";font-size:20px;color:var(--v);font-weight:900}
+.sb .gar[open] summary:after{content:"\2212"}
+.sb .gar p{padding:0 14px 14px;font-size:14.5px;color:var(--soft)}
+
+.sb .bonus-h{text-align:center;font-size:25px;margin-bottom:16px}
+.sb .bonus-h .gratis{color:#fff;background:var(--g);border-radius:8px;padding:0 .22em}
+.sb .bonus-h .n{color:var(--v)}
+.sb .bonus-grid{display:grid;gap:14px}
+.sb .bcard{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 10px 24px rgba(33,25,54,.08)}
+.sb .bcard .bimg{position:relative;background:#f4f1fb}
+.sb .bcard .bimg img{width:100%;height:auto;object-fit:contain}
+.sb .bcard .tag{position:absolute;top:10px;left:10px;background:var(--v);color:#fff;font-weight:900;font-size:12px;letter-spacing:.06em;padding:5px 10px;border-radius:8px}
+.sb .bcard .bt{padding:14px 16px 16px}
+.sb .bcard h3{font-size:19px;margin-bottom:6px}
+.sb .bcard p{font-size:15px;color:var(--soft);line-height:1.45;margin-bottom:10px}
+.sb .hoy{display:inline-block;background:var(--g-soft);color:var(--g);font-weight:900;font-size:14px;padding:5px 12px;border-radius:999px;border:1px solid #bfe8d3}
+
+.sb .stars{color:#f5a623;font-size:16px;letter-spacing:1px}
+.sb .resumen{text-align:center;margin:-6px 0 14px;font-size:14px;color:var(--soft)}
+.sb .rev{display:grid;gap:10px}
+.sb .rcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}
+.sb .rcard p{font-size:15px;margin:6px 0 8px;line-height:1.45}
+.sb .rcard .quien{font-size:13.5px;font-weight:800;color:var(--navy)}
+.sb .rcard .ok{font-size:12px;color:var(--g);font-weight:700;margin-left:6px}
+
+.sb .faq{display:grid;gap:10px}
+.sb .faq details{background:#fff;border:1px solid var(--line);border-radius:14px}
+.sb .faq summary{list-style:none;cursor:pointer;padding:15px 44px 15px 16px;font-weight:800;font-size:15.5px;position:relative;line-height:1.35}
+.sb .faq summary::-webkit-details-marker{display:none}
+.sb .faq summary:after{content:"+";position:absolute;right:14px;top:50%;transform:translateY(-50%);width:24px;height:24px;border-radius:50%;background:var(--v-soft);color:var(--v);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:18px;transition:transform .2s}
+.sb .faq details[open] summary:after{content:"\2212"}
+.sb .faq details p{padding:0 16px 15px;font-size:14.5px;color:var(--soft);line-height:1.5}
+
+.sb .final{text-align:center;padding-bottom:36px}
+.sb .final h2{font-size:24px;margin-bottom:6px}
+.sb .final .sub{font-size:15px;color:var(--soft)}
+.sb .final .btn{margin-top:18px}
+.sb .pie{text-align:center;font-size:12px;color:#9b95a8;padding:8px 16px 26px}
+
+@media (min-width:750px){
+.sb .w{max-width:640px}
+.sb .promesa h1{font-size:36px}
+.sb .bonus-grid{grid-template-columns:1fr 1fr}
+}
+</style>
+
+<div class="sb erfinder-de">
+<div style="background:#d62839;color:#fff;text-align:center;font-weight:800;font-size:14px;padding:9px 10px">🎄 Zu Weihnachten: <b style="color:#ffe08a">Weihnachtswerkstatt des Erfinders GRATIS</b> zu deinem Kauf</div>
+
+<section class="promesa">
+<div class="w">
+<h1>Über <span class="num">120</span> Erfindungen zum Selberbauen, damit dein Kind <span class="emo">den Bildschirm weglegt</span> und wieder kreativ wird</h1>
+</div>
+</section>
+
+<section class="producto">
+<div class="w">
+<div style="position:relative;max-width:400px;margin:0 auto">
+<img src="https://agulhaepano.github.io/erfinder-de/images/mockup.webp" alt="Box des Erfinder-Mega-Packs: über 120 Projekte für Kinder von 5 bis 12 Jahren" fetchpriority="high">
+
+<div aria-hidden="true" style="position:absolute;top:16px;right:6px;width:96px;height:96px;transform:rotate(9deg);z-index:3;pointer-events:none"><svg viewBox="0 0 70 56" width="64" style="position:absolute;top:-34px;left:-14px;transform:rotate(-22deg);overflow:visible"><path d="M10 44 C14 24 26 10 44 8 C54 7 61 13 63 24 C58 19 51 18 46 22 C49 29 51 37 52 44 Z" fill="#d62839"></path><path d="M44 8 C54 7 61 13 63 24 C58 19 51 18 46 22 Z" fill="#a51d2d"></path><rect x="5" y="40" rx="6" fill="#fff" stroke="#e9e3f2" stroke-width="1"></rect><circle cx="63" cy="26" r="7" fill="#fff" stroke="#e9e3f2" stroke-width="1"></circle></svg><div style="position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ef3b4f,#b51f30 70%);box-shadow:0 8px 18px rgba(120,10,20,.35),inset 0 0 0 4px #b51f30,inset 0 0 0 6px #ffe08a;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;font-weight:900;line-height:1.05;padding:8px"><span style="font-size:15px">🎄</span><span style="font-size:10.5px;letter-spacing:.04em;margin-top:2px">GESCHENK ZU</span><span style="font-size:11.5px;color:#ffe08a;letter-spacing:.01em">WEIHNACHTEN</span></div></div>
+</div>
+</div>
+</section>
+
+<section class="dolores">
+<div class="w">
+<h2 class="t2">Kennst du <em>das</em> von zu Hause?</h2>
+<ul>
+<li><i>✕</i><span>Will es gleich nach dem Aufstehen das <b>Tablet</b> und gibt es nicht mehr her?</span></li>
+<li><i>✕</i><span>Hast du das Gefühl, dass Bildschirme seinen <b>Kopf abschalten</b> und die Fantasie gleich mit?</span></li>
+<li><i>✕</i><span>Die Ferien stehen vor der Tür und du hörst schon den ganzen Tag <b>„Mir ist langweilig“</b>?</span></li>
+<li><i>✕</i><span>Jedes Mal, wenn du es wegnimmst, endet es in <b>Streit, Tränen</b> oder Türknallen?</span></li>
+</ul>
+</div>
+</section>
+
+<section class="persona alt">
+<div class="w">
+<img src="https://agulhaepano.github.io/erfinder-de/images/hero-padre-hijo-robot.webp" alt="Papa und Sohn bauen am Tisch gemeinsam ein selbstgemachtes Roboterauto" loading="lazy">
+<p>Dieses Leuchten in seinen Augen, wenn etwas, das <span>es selbst erfunden hat</span>, zum ersten Mal funktioniert.</p>
+</div>
+</section>
+
+<section class="benef">
+<div class="w">
+<h2 class="t2">Mit dem Mega-Pack <em>wirst du</em> …</h2>
+<ul>
+<li><i>✓</i><span><b>einen fertigen Plan</b> für jedes „Mir ist langweilig“ haben, ohne im Internet nach Ideen zu suchen.</span></li>
+<li><i>✓</i><span><b>dein Kind sehen</b>, wie es einen ganzen Nachmittag konzentriert tüftelt und Probleme löst, ohne Bildschirm.</span></li>
+<li><i>✓</i><span><b>Karton, Deckel und Flaschen nutzen</b>, die du schon hast: kein Geld für Material.</span></li>
+<li><i>✓</i><span><b>Familien-Nachmittage erleben</b>, an denen ihr Roboter, Autos, Kräne und Katapulte baut, die wirklich funktionieren.</span></li>
+</ul>
+</div>
+</section>
+
+<section class="visor alt">
+<div class="w">
+<h2 class="t2">Schau dir an, was dich <em>drinnen</em> erwartet</h2>
+<p class="sub">Echte Seiten aus dem Mega-Pack: Materialien, Schritte mit Fotos und die fertige Erfindung.</p>
+<div class="vtrack" id="erfDeVisor">
+<figure><img src="https://agulhaepano.github.io/erfinder-de/images/seite-01.webp" alt="Innenseite des Mega-Packs 1" loading="lazy"></figure>
+<figure><img src="https://agulhaepano.github.io/erfinder-de/images/seite-02.webp" alt="Innenseite des Mega-Packs 2" loading="lazy"></figure>
+<figure><img src="https://agulhaepano.github.io/erfinder-de/images/seite-03.webp" alt="Innenseite des Mega-Packs 3" loading="lazy"></figure>
+<figure><img src="https://agulhaepano.github.io/erfinder-de/images/seite-04.webp" alt="Innenseite des Mega-Packs 4" loading="lazy"></figure>
+<figure><img src="https://agulhaepano.github.io/erfinder-de/images/seite-05.webp" alt="Innenseite des Mega-Packs 5" loading="lazy"></figure>
+<figure><img src="https://agulhaepano.github.io/erfinder-de/images/seite-06.webp" alt="Innenseite des Mega-Packs 6" loading="lazy"></figure>
+<figure><img src="https://agulhaepano.github.io/erfinder-de/images/seite-07.webp" alt="Innenseite des Mega-Packs 7" loading="lazy"></figure>
+<figure><img src="https://agulhaepano.github.io/erfinder-de/images/seite-08.webp" alt="Innenseite des Mega-Packs 8" loading="lazy"></figure>
+<figure><img src="https://agulhaepano.github.io/erfinder-de/images/seite-09.webp" alt="Innenseite des Mega-Packs 9" loading="lazy"></figure>
+</div>
+<div class="vdots" id="erfDeDots"></div>
+<p class="vhint">👉 Wische, um mehr Seiten zu sehen</p>
+</div>
+<script>
+(function(){
+var t=document.getElementById('erfDeVisor'),d=document.getElementById('erfDeDots');if(!t||!d)return;
+var n=t.children.length;for(var i=0;i<n;i++){d.appendChild(document.createElement('i'));}
+function upd(){var w=t.children[0].offsetWidth+12;var k=Math.min(n-1,Math.round(t.scrollLeft/w));for(var j=0;j<n;j++){d.children[j].className=j===k?'on':'';}}
+t.addEventListener('scroll',upd,{passive:true});upd();
+})();
+</script>
+</section>
+
+<section class="app">
+<div class="w">
+<span class="chip">🔓 EXKLUSIVER ZUGANG · NUR HEUTE</span>
+<h2>Dazu: deine <em>App „Erfinder-Werkstatt“</em></h2>
+<p class="sub">Nicht nur zum Ausdrucken. Wenn du heute kaufst, bekommst du Zugang zur App mit dem kompletten Mega-Pack.</p>
+<img src="https://agulhaepano.github.io/erfinder-de/images/app-laboratorio-mockup-a5579336.webp" alt="App „Erfinder-Werkstatt“ auf dem Handy: Start mit Levels und Bereich mit Schritt-für-Schritt-Videos" loading="lazy">
+<ul>
+<li>🎥 <span><b>120 Schritt-für-Schritt-Videos:</b> Play drücken, zuschauen, wie es gebaut wird, und selbst nachbauen.</span></li>
+<li>🏅 <span><b>Medaillen und Levels:</b> auf „Geschafft!“ tippen und für jede Erfindung eine Medaille holen.</span></li>
+<li>🖨️ <span><b>Alles druckbar:</b> PDF in der App öffnen und genau die Seite drucken, die du brauchst.</span></li>
+<li>🔄 <span><b>Alle Updates inklusive:</b> Alles Neue, das wir in die App packen, bekommst du ohne Aufpreis.</span></li>
+</ul>
+<p class="nota">Der App-Zugang mit lebenslangen Updates ist <b>nur im heutigen Angebot</b> enthalten.</p>
+</div>
+</section>
+
+<section class="compra alt" id="comprar">
+<div class="w">
+<div class="ficha">
+<img class="por-dentro" src="https://agulhaepano.github.io/erfinder-de/images/geraete-mockup.webp" alt="So sieht das Mega-Pack innen aus: auf Computer, Tablet und Handy" loading="lazy">
+<h2>Erfinder-Mega-Pack: 120 Projekte ohne Bildschirm + 5 BONI</h2>
+<div class="precio"><span class="ahora">19,90&nbsp;€</span><del>39,90&nbsp;€</del><span class="off">50&nbsp;% RABATT</span></div><p class="erf-mwst">inkl. MwSt. · einmalige Zahlung, kein Abo</p>
+<ul class="incluye">
+<li>📘 PDF mit über 120 Schritt-für-Schritt-Projekten</li>
+<li>📱 Exklusiver App-Zugang + 120 Schritt-für-Schritt-Videos</li>
+<li>🔄 Alle App-Updates inklusive</li>
+<li>🎁 5 Boni geschenkt</li>
+<li>📧 Sofortige Lieferung per E-Mail · lebenslanger Zugang</li>
+</ul>
+
+<p style="text-align:left; color:#555555; margin:0; position:relative; top:20px;">⚡ Nur noch <b><u>3</u></b> Plätze zum Angebotspreis!</p>
+
+<a class="btn" href="#CHECKOUT_LINK_HIER" data-checkout="">JETZT KAUFEN: MEIN MEGA-PACK →</a>
+<p class="seguro">🔒 100 % digital (PDF), es wird nichts verschickt · Sichere Zahlung per Karte und weiteren Zahlungsarten</p>
+
+<details class="gar">
+<summary>🛡️ 30 Tage Geld-zurück-Garantie</summary>
+<p>Wenn es dich nicht überzeugt, bekommst du innerhalb von 30 Tagen 100 % deines Geldes zurück, ohne Fragen. Das Risiko liegt ganz bei uns.</p>
+</details>
+
+<div class="hs-oferta-box">
+<div class="hs-oferta-titulo">ANGEBOT <u>NUR HEUTE, <span class="hs-oferta-dia">MITTWOCH</span></u></div>
+<div class="hs-oferta-texto">Dein Platz ist <b><u>15 Minuten</u></b> für dich reserviert. Wenn du ihn nicht nutzt, <b>geht der Rabatt an die nächste Person.</b></div>
+<div class="hs-oferta-timer">
+<div class="hs-oferta-col"><span class="hs-oferta-min">14</span><small>Minuten</small></div>
+<div class="hs-oferta-sep">:</div>
+<div class="hs-oferta-col"><span class="hs-oferta-seg">41</span><small>Sekunden</small></div>
+</div>
+</div>
+<style>
+.erfinder-de .hs-oferta-box{background:#F07800;border:2px solid #3a2a1a;border-radius:20px;padding:18px 16px 14px;text-align:center;color:#fff;margin:0 0 6px;box-sizing:border-box;width:100%;}
+.erfinder-de .hs-oferta-titulo{font-size:26px;font-weight:800;line-height:1.2;margin-bottom:8px;letter-spacing:.5px;}
+.erfinder-de .hs-oferta-texto{font-size:16px;font-weight:400;line-height:1.6;margin:0 auto 10px;max-width:420px;color:rgba(255,255,255,.92);}
+.erfinder-de .hs-oferta-texto b{font-weight:800;color:#fff;}
+.erfinder-de .hs-oferta-timer{display:flex;justify-content:center;align-items:flex-start;gap:5px;}
+.erfinder-de .hs-oferta-col{display:flex;flex-direction:column;align-items:center;min-width:70px;}
+.erfinder-de .hs-oferta-min,.erfinder-de .hs-oferta-seg,.erfinder-de .hs-oferta-sep{font-size:38px;font-weight:800;line-height:1.1;}
+.erfinder-de .hs-oferta-col small{font-size:14px;font-weight:700;margin-top:2px;white-space:nowrap;}
+@media (max-width:749px){.erfinder-de .hs-oferta-titulo{font-size:22px;}.erfinder-de .hs-oferta-texto{font-size:15px;}.erfinder-de .hs-oferta-min,.erfinder-de .hs-oferta-seg,.erfinder-de .hs-oferta-sep{font-size:34px;}}
+</style>
+<script>
+(function(){
+var dias=['SONNTAG','MONTAG','DIENSTAG','MITTWOCH','DONNERSTAG','FREITAG','SAMSTAG'];
+var hoy=dias[new Date().getDay()];
+document.querySelectorAll('.hs-oferta-dia').forEach(function(el){el.textContent=hoy;});
+var DURACION=15*60, KEY='erf_de_angebot_ende', fin;
+try{fin=parseInt(sessionStorage.getItem(KEY),10);}catch(e){}
+if(!fin||fin<Date.now()){fin=Date.now()+DURACION*1000;try{sessionStorage.setItem(KEY,fin);}catch(e){}}
+function tick(){
+var resta=Math.round((fin-Date.now())/1000);
+if(resta<=0){fin=Date.now()+DURACION*1000;try{sessionStorage.setItem(KEY,fin);}catch(e){}resta=DURACION;}
+var m=Math.floor(resta/60), s=resta%60;
+document.querySelectorAll('.hs-oferta-min').forEach(function(el){el.textContent=(m<10?'0':'')+m;});
+document.querySelectorAll('.hs-oferta-seg').forEach(function(el){el.textContent=(s<10?'0':'')+s;});
+}
+tick(); setInterval(tick,1000);
+})();
+</script>
+</div>
+</div>
+</section>
+
+<section class="bonus">
+<div class="w">
+<h2 class="bonus-h">Nur heute, <span class="sb-dia">Mittwoch</span>, bekommst du diese <span class="n">5</span> BONI <span class="gratis">GRATIS</span></h2>
+<div class="bonus-grid">
+<div class="bcard" style="border:2px dashed #d62839"><div class="bimg"><img src="https://agulhaepano.github.io/erfinder-de/images/ar-bono-navidad-a07a8dc3.webp" alt="Weihnachtswerkstatt des Erfinders" loading="lazy"><span class="tag" style="background:#d62839">🎄 WEIHNACHTSGESCHENK</span></div><div class="bt"><h3>Weihnachtswerkstatt des Erfinders</h3><p>Weihnachts-Erfindungen für die ganze Familie bis Heiligabend, mit Medaillen und Erfinder-Diplom. Damit der schulfreie Dezember nicht nur aus Bildschirm besteht.</p><span class="hoy">GRATIS zu Weihnachten</span></div></div>
+
+<article class="bcard">
+<div class="bimg"><span class="tag">BONUS 1</span><img src="https://agulhaepano.github.io/erfinder-de/images/plan-de-inventores-para-7-dias.webp" alt="Cover des Bonus „Erfinder-Plan für 7 Tage“" loading="lazy"></div>
+<div class="bt"><h3>Erfinder-Plan für 7 Tage</h3><p>Schluss mit Improvisieren jeden Morgen: Du hast sieben fertige Tage, jeder mit eigener Challenge und Mission.</p><span class="hoy">HEUTE GRATIS</span></div>
+</article>
+
+<article class="bcard">
+<div class="bimg"><span class="tag">BONUS 2</span><img src="https://agulhaepano.github.io/erfinder-de/images/plan-14-dias-robotica.webp" alt="Cover des Bonus „14-Tage-Plan: Robotik für zuhause“" loading="lazy"></div>
+<div class="bt"><h3>14-Tage-Plan: Robotik für zuhause</h3><p>Du musst nicht überlegen, was als Nächstes kommt: Du weißt, was ihr baut, in welcher Reihenfolge und wie lange pro Tag.</p><span class="hoy">HEUTE GRATIS</span></div>
+</article>
+
+<article class="bcard">
+<div class="bimg"><span class="tag">BONUS 3</span><img src="https://agulhaepano.github.io/erfinder-de/images/guia-rapida-de-ajustes-y-pruebas.webp" alt="Cover des Bonus „Schnellanleitung: Anpassen & Testen“" loading="lazy"></div>
+<div class="bt"><h3>Schnellanleitung: Anpassen &amp; Testen</h3><p>Wenn sich ein Rad nicht dreht oder der Kran nichts hebt, hast du die Lösung Schritt für Schritt.</p><span class="hoy">HEUTE GRATIS</span></div>
+</article>
+
+<article class="bcard">
+<div class="bimg"><span class="tag">BONUS 4</span><img src="https://agulhaepano.github.io/erfinder-de/images/checklist-de-materiales-reciclados.webp" alt="Cover des Bonus „Checkliste Recycling-Materialien“" loading="lazy"></div>
+<div class="bt"><h3>Checkliste Recycling-Materialien</h3><p>Du wirfst nichts Brauchbares mehr weg und legst dir einen Vorrat an Karton, Deckeln und Flaschen an, sofort einsatzbereit.</p><span class="hoy">HEUTE GRATIS</span></div>
+</article>
+
+<article class="bcard">
+<div class="bimg"><span class="tag">BONUS 5</span><img src="https://agulhaepano.github.io/erfinder-de/images/40-inventos-para-patio-y-aire-libre.webp" alt="Cover des Bonus „40 Erfindungen für Garten und draußen“" loading="lazy"></div>
+<div class="bt"><h3>40 Erfindungen für Garten und draußen</h3><p>Wenn es warm ist und keiner drinnen bleiben will, habt ihr 40 Erfindungen zum Spielen draußen.</p><span class="hoy">HEUTE GRATIS</span></div>
+</article>
+
+</div>
+<a class="btn" href="#CHECKOUT_LINK_HIER" data-checkout="">JETZT KAUFEN: PACK + 5 BONI →</a>
+</div>
+<script>
+(function(){
+function dia(){
+try{var d=new Intl.DateTimeFormat('de-DE',{weekday:'long',timeZone:'Europe/Berlin'}).format(new Date());}
+catch(e){var d=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'][new Date().getDay()];}
+d=d.charAt(0).toUpperCase()+d.slice(1);
+document.querySelectorAll('.sb-dia').forEach(function(el){el.textContent=d;});
+}
+dia();
+document.addEventListener('visibilitychange',function(){if(!document.hidden)dia();});
+})();
+</script>
+</section>
+
+<section class="resenas alt">
+<div class="w">
+<h2 class="t2">Das erzählen die <em>Familien</em></h2>
+<p class="resumen"><span class="stars">★★★★★</span> 5,0 · Bewertungen von Käufern</p>
+<div class="rev">
+<div class="rcard"><span class="stars">★★★★★</span><p>„Mein Sohn hat viel zu viel Zeit mit dem Tablet verbracht. Mit diesem Pack hat er angefangen, Roboter aus Sachen zu bauen, die wir zu Hause hatten, und jetzt denkt er sich ständig neue Ideen aus.“</p><span class="quien">Markus, Papa von Paul</span></div>
+<div class="rcard"><span class="stars">★★★★★</span><p>„Mir gefällt, dass man kein Geld für komplizierte Materialien ausgeben muss. Vieles hatten wir zu Hause, und trotzdem sind die Ergebnisse überraschend. Danke 👍🏼“</p><span class="quien">Julia, Mama von Felix</span></div>
+<div class="rcard"><span class="stars">★★★★★</span><p>„Ich war überrascht, wie einfach die Materialien sind. Die Projekte machen Spaß, sind leicht nachzumachen, und die Kinder lernen, indem sie mit ihren Händen etwas erschaffen.“</p><span class="quien">Sabine, Mama von Jonas</span></div>
+<div class="rcard"><span class="stars">★★★★★</span><p>„Die Projekte bleiben spannend, weil sie so abwechslungsreich sind. Jeder Roboter ist anders, und deshalb haben sie immer Lust auf die nächste Challenge.“</p><span class="quien">Thomas, Papa von Emma</span></div>
+<div class="rcard"><span class="stars">★★★★★</span><p>„Eine super Alternative, um sie mal eine Weile von den Bildschirmen wegzubekommen. Mein Sohn beschäftigt sich stundenlang mit Bauen und Experimentieren.“</p><span class="quien">Katrin, Mama von Leon</span></div>
+<div class="rcard"><span class="stars">★★★★★</span><p>„Ich habe das Pack für meinen Neffen gekauft, und am Ende wurde es eine Beschäftigung für die ganze Familie. Absolut empfehlenswert 👍🏼“</p><span class="quien">Stefan, Onkel von Noah</span></div>
+</div>
+</div>
+</section>
+
+<section class="preguntas">
+<div class="w">
+<h2 class="t2">Häufige Fragen</h2>
+<div class="faq">
+<details><summary>Ist das nur ein PDF?</summary><p>Nein. Du bekommst das PDF mit über 120 Projekten und dazu Schritt-für-Schritt-Videos, damit dein Kind sieht, wie jede Erfindung gebaut wird, und nicht beim Lesen der Anleitung hängen bleibt.</p></details>
+<details><summary>Bekomme ich etwas nach Hause geschickt?</summary><p>Nein, es ist 100 % digital: kein Versand, keine Wartezeit. Du bekommst es per E-Mail, sobald die Zahlung bestätigt ist. Du öffnest es auf Handy, Tablet oder Computer und druckst die Seiten aus, die du möchtest.</p></details>
+<details><summary>Für welches Alter ist es geeignet?</summary><p>Es ist für Kinder von 5 bis 12 Jahren gedacht. Eine Übersicht zeigt, womit man je nach Alter anfängt, und bei jedem Projekt steht, ob ein Erwachsener dabei sein sollte.</p></details>
+<details><summary>Muss ich Material kaufen?</summary><p>Nein. Fast alles wird aus Dingen gebaut, die du schon hast: Karton, Deckel, Rollen, Stäbchen, Flaschen, Schnur und Papier. Der Bonus „Checkliste“ hilft dir, alles vorher zu sammeln.</p></details>
+<details><summary>Muss ich mich mit Robotik oder Basteln auskennen?</summary><p>Nein. Die Projekte fangen bei null an, vom Einfachsten bis zum Anspruchsvollsten, mit klaren Schritten und einer Anleitung für alles, was nicht auf Anhieb klappt.</p></details>
+<details><summary>Warum nicht einfach kostenlos im Internet nach Ideen suchen?</summary><p>Weil du hier über 120 getestete Projekte hast, geordnet und an einem Ort. Du verschwendest nicht den Nachmittag mit der Suche nach einzelnen Anleitungen, während dein Kind wieder am Bildschirm hängt.</p></details>
+<details><summary>Und wenn es mir nicht gefällt?</summary><p>Du hast 30 Tage Garantie. Wenn es dich nicht überzeugt, schreibst du uns und bekommst 100 % deines Geldes zurück, ohne Fragen.</p></details>
+</div>
+</div>
+</section>
+
+<section class="final alt">
+<div class="w">
+<h2>Heute kann der erste Nachmittag ohne Bildschirm sein</h2>
+<p class="sub">Mega-Pack + 5 BONI für <b>19,90&nbsp;€</b> <small>(inkl. MwSt.)</small> · 30 Tage Garantie</p>
+<a class="btn" href="#CHECKOUT_LINK_HIER" data-checkout="">JETZT KAUFEN UND HEUTE STARTEN →</a>
+</div>
+</section>
+
+<p class="pie">© 2026 [Firmenname] · Digitales Produkt · Die Bilder dienen der Veranschaulichung</p>
+
+<div class="sb-venta" id="erfDeVenta" aria-live="polite">
+<img src="https://agulhaepano.github.io/erfinder-de/images/mockup.webp" alt="">
+<div><b id="erfDeVentaT">Lukas aus München hat das Mega-Pack + Küchenlabor gekauft</b><small id="erfDeVentaH">vor 2 Minuten</small></div>
+<span class="ok">✓</span>
+</div>
+<style>
+.erfinder-de .sb-venta{position:fixed;z-index:120;left:10px;bottom:14px;max-width:340px;width:calc(100% - 20px);display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #e9e3f2;border-radius:16px;padding:10px 12px;box-shadow:0 14px 40px rgba(33,25,54,.22);font-family:Inter,system-ui,sans-serif;opacity:0;transform:translateY(20px);pointer-events:none;transition:opacity .3s,transform .3s}
+.erfinder-de .sb-venta.on{opacity:1;transform:translateY(0)}
+.erfinder-de .sb-venta img{width:44px;height:44px;object-fit:contain;border-radius:10px;background:#f1edff;flex:0 0 44px}
+.erfinder-de .sb-venta b{display:block;font-size:13.5px;line-height:1.3;color:#211936;font-weight:700}
+.erfinder-de .sb-venta small{display:block;font-size:12px;color:#6a6478;margin-top:2px}
+.erfinder-de .sb-venta .ok{margin-left:auto;color:#1c9d68;font-weight:900}
+</style>
+<script>
+(function(){
+var v=[{"name": "Lukas", "location": "München", "product": "das Mega-Pack + Küchenlabor"}, {"name": "Anna", "location": "Köln", "product": "das Mega-Pack + 30 Missionen mit Abzeichen + Küchenlabor"}, {"name": "Jonas", "location": "Hamburg", "product": "das Mega-Pack + Küchenlabor"}, {"name": "Thomas", "location": "Bremen", "product": "das Erfinder-Mega-Pack"}, {"name": "Daniel", "location": "Leipzig", "product": "das Mega-Pack + Roboter, die sich bewegen"}, {"name": "Jessica", "location": "Berlin", "product": "das Mega-Pack + Konzentrationsheft"}, {"name": "Michael", "location": "Berlin", "product": "das Mega-Pack + Roboter, die sich bewegen"}, {"name": "Stefan", "location": "Frankfurt", "product": "das Erfinder-Mega-Pack"}, {"name": "Florian", "location": "Stuttgart", "product": "das Erfinder-Mega-Pack"}, {"name": "Tobias", "location": "Berlin", "product": "das Erfinder-Mega-Pack"}, {"name": "Matthias", "location": "Nürnberg", "product": "das Mega-Pack + Optische Magie"}, {"name": "Jan", "location": "Dresden", "product": "das Mega-Pack + Küchenlabor"}, {"name": "Melanie", "location": "Berlin", "product": "das Mega-Pack + Küchenlabor + Roboter, die sich bewegen"}, {"name": "Klaus", "location": "Düsseldorf", "product": "das Mega-Pack + Konzentrationsheft"}, {"name": "Sophie", "location": "Hannover", "product": "das Erfinder-Mega-Pack"}, {"name": "Wolfgang", "location": "Augsburg", "product": "das Erfinder-Mega-Pack"}, {"name": "Laura", "location": "Berlin", "product": "das Erfinder-Mega-Pack"}, {"name": "Petra", "location": "Bonn", "product": "das Mega-Pack + Küchenlabor + Tschüss „Mir ist langweilig“"}, {"name": "Nadine", "location": "Hamburg", "product": "das Erfinder-Mega-Pack"}, {"name": "Jürgen", "location": "Dortmund", "product": "das Mega-Pack + Küchenlabor"}, {"name": "Lena", "location": "Münster", "product": "das Mega-Pack + Roboter, die sich bewegen + Küchenlabor"}, {"name": "Niklas", "location": "Freiburg", "product": "das Mega-Pack + Küchenlabor"}, {"name": "Sebastian", "location": "Karlsruhe", "product": "das Erfinder-Mega-Pack"}, {"name": "Maria", "location": "Mainz", "product": "das Erfinder-Mega-Pack"}, {"name": "Lars", "location": "Kiel", "product": "das Mega-Pack + Roboter, die sich bewegen"}, {"name": "Felix", "location": "Regensburg", "product": "das Erfinder-Mega-Pack"}, {"name": "Heike", "location": "Essen", "product": "das Erfinder-Mega-Pack"}, {"name": "Julia", "location": "Heidelberg", "product": "das Erfinder-Mega-Pack"}, {"name": "Martin", "location": "Rostock", "product": "das Erfinder-Mega-Pack"}, {"name": "Sandra", "location": "Wiesbaden", "product": "das Erfinder-Mega-Pack"}],el=document.getElementById('erfDeVenta'),t=document.getElementById('erfDeVentaT'),h=document.getElementById('erfDeVentaH');
+if(!v.length||!el)return;
+for(var i=v.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),x=v[i];v[i]=v[j];v[j]=x;}
+var k=0,min=2+Math.floor(Math.random()*4);
+function una(){var s=v[k%v.length];k++;
+t.textContent=s.name+(s.location?' aus '+s.location:'')+' hat '+s.product+' gekauft';
+h.textContent='vor '+min+' Minuten';
+min+=3+Math.floor(Math.random()*9);if(min>58)min=2+Math.floor(Math.random()*4);
+el.classList.add('on');setTimeout(function(){el.classList.remove('on');},5500);}
+setTimeout(function(){una();setInterval(una,16000);},7000);
+})();
+</script>
+
+<style>
+.erfinder-de .erf-mwst{font-size:13px;color:#6a6478;margin:0 0 4px}
+.erfinder-de .erf-legal{max-width:640px;margin:0 auto;padding:0 16px 90px;display:grid;gap:8px}
+.erfinder-de .erf-legal details{background:#fff;border:1px solid #e9e3f2;border-radius:12px}
+.erfinder-de .erf-legal summary{cursor:pointer;list-style:none;padding:12px 14px;font-weight:800;font-size:14px;color:#211936}
+.erfinder-de .erf-legal summary::-webkit-details-marker{display:none}
+.erfinder-de .erf-legal .erf-lt{padding:0 14px 14px;font-size:13px;line-height:1.6;color:#4b4558}
+.erfinder-de .erf-legal .erf-lt p{margin:0 0 8px}
+.erfinder-de .erf-links{text-align:center;font-size:12.5px;color:#6a6478;margin:0 0 6px}
+.erfinder-de .erf-modal{position:fixed;inset:0;z-index:2147483000;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;padding:16px}
+.erfinder-de .erf-modal.on{display:flex}
+.erfinder-de .erf-modal-box{background:#fff;border-radius:16px;max-width:440px;width:100%;padding:26px 22px;box-shadow:0 24px 60px rgba(0,0,0,.35);text-align:center;font-family:Inter,system-ui,sans-serif}
+.erfinder-de .erf-modal-box h2{font-size:23px;font-weight:800;color:#111827;margin:0 0 8px;line-height:1.25}
+.erfinder-de .erf-modal-box p{font-size:14px;color:#4b5563;line-height:1.6;margin:0 0 18px}
+.erfinder-de .erf-modal-box a{display:block;background:#1e293b;color:#fff;font-weight:700;font-size:16px;padding:14px;border-radius:12px;text-decoration:none}
+.erfinder-de .erf-modal-box button{display:block;width:100%;background:transparent;border:0;color:#6b7280;font-size:14px;padding:10px;margin-top:4px;cursor:pointer;font-family:inherit}
+</style>
+<div class="erf-legal">
+<p class="erf-links">Impressum · Datenschutz · AGB · Widerrufsbelehrung</p>
+<details><summary>Impressum</summary><div class="erf-lt">
+<p><b>Angaben gemäß § 5 DDG</b></p>
+<p>[Firmenname]<br>[Adresse]<br>[PLZ Ort, Land]</p>
+<p>Vertreten durch: [Vertretungsberechtigt]</p>
+<p>Kontakt: E-Mail: [E-Mail]</p>
+<p>Umsatzsteuer-ID: [USt-IdNr., falls vorhanden]</p>
+<p>Plattform der EU-Kommission zur Online-Streitbeilegung: https://ec.europa.eu/consumers/odr. Wir sind nicht verpflichtet und nicht bereit, an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+</div></details>
+<details><summary>Datenschutzerklärung</summary><div class="erf-lt">
+<p><b>Verantwortlicher:</b> [Firmenname], [Adresse], [E-Mail].</p>
+<p>Wir verarbeiten personenbezogene Daten (z. B. Name, E-Mail-Adresse, Zahlungsdaten) nur, soweit dies zur Abwicklung deiner Bestellung und zur Bereitstellung des digitalen Produkts erforderlich ist (Art. 6 Abs. 1 lit. b DSGVO). Die Zahlung wird über unseren Zahlungsdienstleister [Name des Zahlungsanbieters] abgewickelt.</p>
+<p>Diese Seite kann Cookies und Analyse-/Marketing-Tools (z. B. Meta-Pixel) verwenden, sofern du eingewilligt hast (Art. 6 Abs. 1 lit. a DSGVO). Du kannst deine Einwilligung jederzeit widerrufen.</p>
+<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde. Kontakt: [E-Mail].</p>
+</div></details>
+<details><summary>AGB</summary><div class="erf-lt">
+<p><b>1. Geltungsbereich:</b> Diese AGB gelten für alle Bestellungen digitaler Produkte bei [Firmenname] über diese Website.</p>
+<p><b>2. Vertragsschluss:</b> Mit Klick auf den Bestellbutton im Checkout gibst du ein verbindliches Angebot ab. Der Vertrag kommt mit der Bestellbestätigung per E-Mail zustande.</p>
+<p><b>3. Preise:</b> Alle Preise sind Endpreise in Euro inkl. der gesetzlichen Mehrwertsteuer. Es fallen keine Versandkosten an, da das Produkt ausschließlich digital geliefert wird.</p>
+<p><b>4. Lieferung:</b> Der Zugang zum PDF und zur App wird nach Zahlungseingang per E-Mail bereitgestellt.</p>
+<p><b>5. Nutzungsrecht:</b> Du erhältst ein einfaches, nicht übertragbares Nutzungsrecht für den privaten Gebrauch.</p>
+<p><b>6. Garantie:</b> Zusätzlich zu deinen gesetzlichen Rechten gewähren wir eine freiwillige 30-Tage-Geld-zurück-Garantie. Kontakt: [E-Mail].</p>
+</div></details>
+<details><summary>Widerrufsbelehrung</summary><div class="erf-lt">
+<p><b>Widerrufsrecht:</b> Du hast das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des Vertragsschlusses. Um dein Widerrufsrecht auszuüben, musst du uns ([Firmenname], [Adresse], [E-Mail]) mittels einer eindeutigen Erklärung (z. B. per E-Mail) über deinen Entschluss informieren.</p>
+<p><b>Folgen des Widerrufs:</b> Wenn du diesen Vertrag widerrufst, zahlen wir dir alle Zahlungen unverzüglich und spätestens binnen vierzehn Tagen zurück, über dasselbe Zahlungsmittel, das du bei der ursprünglichen Transaktion eingesetzt hast.</p>
+<p><b>Vorzeitiges Erlöschen bei digitalen Inhalten:</b> Das Widerrufsrecht erlischt, wenn wir mit der Ausführung des Vertrags (Bereitstellung des Downloads bzw. App-Zugangs) begonnen haben, nachdem du ausdrücklich zugestimmt hast, dass wir vor Ablauf der Widerrufsfrist mit der Ausführung beginnen, und du deine Kenntnis davon bestätigt hast, dass du durch deine Zustimmung dein Widerrufsrecht verlierst.</p>
+<p><b>Muster-Widerrufsformular:</b> An [Firmenname], [Adresse], [E-Mail]: Hiermit widerrufe(n) ich/wir den von mir/uns abgeschlossenen Vertrag über den Kauf folgender digitaler Inhalte: … / Bestellt am: … / Name: … / Anschrift: … / Datum: …</p>
+</div></details>
+</div>
+
+<div class="erf-modal" id="erfDeExit" role="dialog" aria-modal="true">
+<div class="erf-modal-box">
+<h2>Warte! Wir haben ein Geschenk für dich 🎁</h2>
+<p>Bevor du gehst: Schau dir dieses exklusive Angebot an, mit einem Rabatt, den es nur jetzt gibt.</p>
+<a href="#DOWNSELL_LINK_HIER">Angebot ansehen</a>
+<button type="button" id="erfDeExitNo">Nein, danke</button>
+</div>
+</div>
+<script>
+(function(){
+var m=document.getElementById('erfDeExit');if(!m)return;
+var K='erf_de_exit_shown',shown=false;
+try{shown=sessionStorage.getItem(K)==='1';}catch(e){}
+function open(){if(shown)return;shown=true;try{sessionStorage.setItem(K,'1');}catch(e){}m.classList.add('on');}
+function close(){m.classList.remove('on');}
+document.getElementById('erfDeExitNo').addEventListener('click',close);
+m.addEventListener('click',function(e){if(e.target===m)close();});
+document.addEventListener('mouseout',function(e){if(!e.relatedTarget&&e.clientY<=5)open();});
+var lastY=window.scrollY,lastT=Date.now();
+window.addEventListener('scroll',function(){var y=window.scrollY,t=Date.now();if(y>800&&lastY-y>250&&t-lastT<300)open();lastY=y;lastT=t;},{passive:true});
+})();
+<\/script>
+</div>
