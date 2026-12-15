@@ -1,0 +1,566 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&amp;display=swap">
+<style>
+.ec-vs{--v:#5b3df5;--v-soft:#f1edff;--y:#ffd84d;--y-dark:#e6a800;--navy:#211936;--ink:#211936;--soft:#6a6478;--line:#e9e3f2;--g:#1c9d68;--g-soft:#eafbf3;--red:#d62839;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);line-height:1.55;background:#fffdf8;overflow-x:hidden;font-size:16px;text-align:left}
+.ec-vs *{box-sizing:border-box}
+.ec-vs img{max-width:100%;height:auto;display:block}
+.ec-vs h1,.ec-vs h2,.ec-vs h3{margin:0;font-weight:900;letter-spacing:-.02em;color:var(--navy);line-height:1.18}
+.ec-vs p{margin:0}
+.ec-vs .w{max-width:600px;margin:0 auto;padding:0 16px}
+.ec-vs section{padding:28px 0}
+.ec-vs .alt{background:#f8f5ff}
+.ec-vs .t2{font-size:24px;text-align:center;margin-bottom:10px}
+.ec-vs .t2 em{font-style:normal;color:var(--v)}
+.ec-vs .lead{text-align:center;color:var(--soft);font-size:15.5px;margin-bottom:18px}
+.ec-vs .emo{background:linear-gradient(transparent 58%,rgba(255,216,77,.95) 0);padding:0 .05em}
+.ec-vs .num{color:#fff;background:var(--v);border-radius:10px;padding:0 .2em;white-space:nowrap}
+
+/* Top-Leiste */
+.ec-vs .top{background:#211936;color:#fff;padding:9px 12px;text-align:center;font-size:13.5px;font-weight:800;line-height:1.35}
+.ec-vs .top b{color:#ffd84d}
+.ec-vs .top .ec-mm,.ec-vs .top .ec-ss{display:inline-block;background:var(--red);color:#fff;border-radius:5px;padding:1px 5px;min-width:26px;font-variant-numeric:tabular-nums}
+
+/* Hero */
+.ec-vs .hero{padding:20px 0 26px;background:radial-gradient(circle at 10% 0%,rgba(255,216,77,.35),transparent 40%),radial-gradient(circle at 95% 10%,rgba(91,61,245,.15),transparent 40%)}
+.ec-vs .pill{display:table;margin:0 auto 12px;background:var(--v);color:#fff;font-weight:900;font-size:12px;letter-spacing:.04em;text-transform:uppercase;padding:5px 12px;border-radius:30px}
+.ec-vs .hero h1{font-size:28px;line-height:1.16;text-align:center}
+.ec-vs .hero .sub{text-align:center;font-size:16px;color:#3d3550;margin:13px 0 4px}
+.ec-vs .hero .sub b{color:var(--navy)}
+.ec-vs .heroimg{max-width:340px;margin:18px auto 0;border-radius:18px;overflow:hidden;box-shadow:0 14px 40px rgba(33,25,54,.22)}
+.ec-vs .hprice{text-align:center;font-size:15px;color:#3d3550;margin:0 0 12px}
+.ec-vs .hprice b{font-size:22px;color:var(--navy);font-weight:900}
+.ec-vs .badges{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin:14px 0 0}
+.ec-vs .badges span{background:#fff;border:1px solid var(--line);border-radius:30px;padding:5px 10px;font-size:12.5px;font-weight:700;color:#3d3550}
+
+/* Buttons */
+.ec-vs .btn{display:flex;align-items:center;justify-content:center;width:100%;max-width:520px;margin:0 auto;padding:17px 14px;border-radius:14px;background:var(--y);color:#000!important;font-weight:900;font-size:18px;text-decoration:none!important;box-shadow:0 6px 0 var(--y-dark);animation:ecVsPulse 1.6s ease-in-out infinite;text-align:center;line-height:1.25;flex-direction:column;gap:2px}
+.ec-vs .btn:hover{filter:brightness(1.03)}
+.ec-vs .btn:active{transform:translateY(3px);box-shadow:0 3px 0 var(--y-dark)}
+.ec-vs .btn small{display:block;font-size:12.5px;font-weight:700}
+@keyframes ecVsPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+@media (prefers-reduced-motion:reduce){.ec-vs .btn{animation:none}}
+.ec-vs .safe{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:12.5px;color:var(--soft);font-weight:600}
+.ec-vs .ctawrap{margin-top:20px}
+
+/* Texte */
+.ec-vs .txt{font-size:15.5px;color:#3d3550}
+.ec-vs .txt p+p{margin-top:12px}
+.ec-vs .txt b{color:var(--navy)}
+.ec-vs .quote{background:#fff;border-left:5px solid var(--y);border-radius:12px;padding:14px 16px;margin:16px 0;font-size:15.5px;font-weight:700;color:var(--navy);box-shadow:0 6px 20px rgba(33,25,54,.06)}
+.ec-vs .prob{display:grid;gap:10px;margin-top:4px}
+.ec-vs .prob div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 14px 13px 46px;position:relative;font-size:15px;color:#3d3550}
+.ec-vs .prob div:before{content:"✗";position:absolute;left:14px;top:12px;width:22px;height:22px;border-radius:50%;background:#fde8ea;color:var(--red);font-weight:900;font-size:13px;display:flex;align-items:center;justify-content:center}
+.ec-vs .prob b{color:var(--navy)}
+.ec-vs .solimg{margin:16px auto 0;border-radius:18px;overflow:hidden;box-shadow:0 12px 34px rgba(33,25,54,.16)}
+
+/* Karten */
+.ec-vs .grid{display:grid;gap:12px}
+.ec-vs .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;gap:13px;align-items:flex-start;box-shadow:0 6px 18px rgba(33,25,54,.05)}
+.ec-vs .card .ic{flex:0 0 46px;width:46px;height:46px;border-radius:13px;background:var(--v-soft);display:flex;align-items:center;justify-content:center;font-size:24px}
+.ec-vs .card h3{font-size:16.5px;margin-bottom:4px}
+.ec-vs .card p{font-size:14.5px;color:var(--soft)}
+
+/* Monat 1 */
+.ec-vs .m1{display:grid;gap:16px;align-items:center}
+.ec-vs .m1 .cov{border-radius:16px;overflow:hidden;box-shadow:0 14px 36px rgba(33,25,54,.2);max-width:380px;margin:0 auto;width:100%}
+.ec-vs .olist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.ec-vs .olist li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 9px;font-size:13px;font-weight:700;color:var(--navy);line-height:1.3}
+.ec-vs .olist li span{color:var(--v);font-weight:900;margin-right:3px}
+.ec-vs .olist li.full{grid-column:1 / -1;background:#fffbea;border-color:#f1d77a}
+
+/* Monate */
+.ec-vs .months{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.ec-vs .m{background:#fff;border:1px solid var(--line);border-radius:14px;padding:11px 6px 10px;text-align:center}
+.ec-vs .m .e{font-size:26px;line-height:1}
+.ec-vs .m b{display:block;font-size:13px;margin-top:5px;color:var(--navy)}
+.ec-vs .m span{display:block;font-size:11.5px;color:var(--soft);line-height:1.3;margin-top:2px}
+.ec-vs .mnow{border-color:var(--v)!important;box-shadow:0 0 0 2px rgba(91,61,245,.25)}
+
+/* Schritte */
+.ec-vs .steps3{display:grid;gap:10px;counter-reset:s}
+.ec-vs .steps3 div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 14px 14px 58px;position:relative;font-size:14.5px;color:var(--soft);counter-increment:s}
+.ec-vs .steps3 div:before{content:counter(s);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--v);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center}
+.ec-vs .steps3 b{display:block;color:var(--navy);font-size:16px;margin-bottom:2px}
+
+/* Level */
+.ec-vs .lv{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 0 16px}
+.ec-vs .lv div{background:#fff;border:2px solid var(--line);border-radius:14px;padding:12px 6px;text-align:center}
+.ec-vs .lv div:nth-child(2){border-color:#c9bdfc}
+.ec-vs .lv div:nth-child(3){border-color:#ffd84d;background:#fffbea}
+.ec-vs .lv .e{font-size:30px;line-height:1}
+.ec-vs .lv b{display:block;font-size:13px;margin-top:6px}
+.ec-vs .lv small{display:block;font-size:11px;color:var(--soft);margin-top:2px}
+.ec-vs .dipl{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px}
+.ec-vs .dipl img{width:42%;border-radius:10px;flex:0 0 42%}
+.ec-vs .dipl p{font-size:14.5px;color:#3d3550}
+.ec-vs .dipl b{color:var(--navy)}
+
+/* Checks */
+.ec-vs .checks{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.ec-vs .checks li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 14px 13px 46px;position:relative;font-size:15px;color:#3d3550}
+.ec-vs .checks li:before{content:"✓";position:absolute;left:14px;top:12px;width:22px;height:22px;border-radius:50%;background:var(--g);color:#fff;font-weight:900;font-size:13px;display:flex;align-items:center;justify-content:center}
+.ec-vs .checks li b{color:var(--navy)}
+
+/* Preisvergleich */
+.ec-vs .cmp{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 8px 24px rgba(33,25,54,.06)}
+.ec-vs .cmp .row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 16px;border-bottom:1px dashed var(--line);font-size:15px}
+.ec-vs .cmp .row span:last-child{font-weight:800;white-space:nowrap;color:var(--soft)}
+.ec-vs .cmp .row.hl{background:#fffbea;border-bottom:0}
+.ec-vs .cmp .row.hl span:first-child{font-weight:900;color:var(--navy)}
+.ec-vs .cmp .row.hl span:last-child{color:#117a4f;font-size:19px;font-weight:900}
+.ec-vs .anchor{text-align:center;margin-top:16px;font-size:15px;color:#3d3550}
+
+/* Garantie */
+.ec-vs .guar{display:flex;gap:14px;align-items:center;background:#fff;border:2px solid #bfe9d5;border-radius:18px;padding:16px}
+.ec-vs .guar .seal{flex:0 0 76px;width:76px;height:76px;border-radius:50%;background:var(--g);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;line-height:1}
+.ec-vs .guar .seal b{font-size:26px}
+.ec-vs .guar .seal small{font-size:11px;margin-top:2px}
+.ec-vs .guar h3{font-size:17px;margin-bottom:5px}
+.ec-vs .guar p{font-size:14.5px;color:var(--soft)}
+
+/* FAQ */
+.ec-vs .faq{display:grid;gap:10px}
+.ec-vs .faq details{background:#fff;border:1px solid var(--line);border-radius:14px}
+.ec-vs .faq summary{list-style:none;cursor:pointer;padding:15px 44px 15px 16px;font-weight:800;font-size:15.5px;position:relative;line-height:1.35}
+.ec-vs .faq summary::-webkit-details-marker{display:none}
+.ec-vs .faq summary:after{content:"+";position:absolute;right:14px;top:50%;transform:translateY(-50%);width:24px;height:24px;border-radius:50%;background:var(--v-soft);color:var(--v);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:18px}
+.ec-vs .faq details[open] summary:after{content:"\2212"}
+.ec-vs .faq details p{padding:0 16px 15px;font-size:14.5px;color:var(--soft);line-height:1.5}
+
+/* Kaufbereich */
+.ec-vs .buy{background:#211936;padding:30px 0 32px;color:#fff}
+.ec-vs .buy .box{background:#fff;border-radius:22px;padding:20px 16px 18px;box-shadow:0 20px 50px rgba(0,0,0,.3);border:3px solid #ffd84d}
+.ec-vs .buy .tag{display:inline-block;background:var(--red);color:#fff;font-weight:900;font-size:12px;padding:5px 11px;border-radius:30px;letter-spacing:.03em;text-transform:uppercase}
+.ec-vs .buy .hd{text-align:center}
+.ec-vs .buy h2{font-size:23px;margin:10px 0 4px}
+.ec-vs .buy .club{font-size:14px;color:var(--v);font-weight:800}
+.ec-vs .buy .pic{width:170px;margin:12px auto 4px}
+.ec-vs .inc{list-style:none;margin:10px 0 14px;padding:0;display:grid;gap:7px}
+.ec-vs .inc li{font-size:14.5px;color:#3d3550;padding-left:26px;position:relative}
+.ec-vs .inc li:before{content:"✓";position:absolute;left:0;top:0;color:var(--g);font-weight:900}
+.ec-vs .price{text-align:center;background:#fffbea;border:1px dashed #e6a800;border-radius:14px;padding:12px 10px;margin-bottom:14px}
+.ec-vs .price .lbl{font-size:13px;color:var(--soft);font-weight:700}
+.ec-vs .price .big{font-size:40px;font-weight:900;color:var(--navy);line-height:1.05;letter-spacing:-.02em}
+.ec-vs .price .big small{font-size:17px;font-weight:800}
+.ec-vs .price .mw{font-size:12.5px;color:var(--soft);margin-top:3px}
+.ec-vs .timer{display:flex;justify-content:center;align-items:center;gap:6px;margin:0 0 14px;font-size:13px;font-weight:800;color:var(--red);flex-wrap:wrap;text-align:center}
+.ec-vs .timer b{background:var(--red);color:#fff;border-radius:7px;padding:3px 7px;font-size:16px;min-width:34px;text-align:center;font-variant-numeric:tabular-nums}
+
+/* Social proof */
+.ec-vs .proof{position:fixed;z-index:2147482000;left:10px;bottom:14px;max-width:340px;width:calc(100% - 20px);display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #e9e3f2;border-radius:16px;padding:10px 12px;box-shadow:0 14px 40px rgba(33,25,54,.22);opacity:0;transform:translateY(20px);pointer-events:none;transition:opacity .3s,transform .3s}
+.ec-vs .proof.on{opacity:1;transform:translateY(0)}
+.ec-vs .proof img{width:44px;height:44px;object-fit:contain;border-radius:10px;background:#f1edff;flex:0 0 44px}
+.ec-vs .proof b{display:block;font-size:13.5px;line-height:1.3;color:#211936;font-weight:700}
+.ec-vs .proof small{display:block;font-size:12px;color:#6a6478;margin-top:2px}
+.ec-vs .proof .ok{margin-left:auto;color:#1c9d68;font-weight:900}
+
+/* Exit-Popup */
+.ec-vs .erf-modal{position:fixed;inset:0;z-index:2147483000;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;padding:16px}
+.ec-vs .erf-modal.on{display:flex}
+.ec-vs .erf-modal-box{background:#fff;border-radius:18px;max-width:440px;width:100%;padding:26px 20px 20px;box-shadow:0 24px 60px rgba(0,0,0,.35);text-align:center}
+.ec-vs .erf-modal-box img{width:120px;margin:0 auto 10px;border-radius:12px}
+.ec-vs .erf-modal-box h2{font-size:23px;margin:0 0 8px;line-height:1.25}
+.ec-vs .erf-modal-box p{font-size:15px;color:#4b5563;line-height:1.55;margin:0 0 16px}
+.ec-vs .erf-modal-box .btn{font-size:17px}
+.ec-vs .erf-modal-box button{display:block;width:100%;background:transparent;border:0;color:#6b7280;font-size:14px;padding:12px 10px 2px;margin-top:6px;cursor:pointer;font-family:inherit;text-decoration:underline}
+
+/* Footer / Rechtliches */
+.ec-vs .pie{text-align:center;font-size:12px;color:#6a6478;padding:18px 16px 10px}
+.ec-vs .erf-legal{max-width:640px;margin:0 auto;padding:0 16px 90px;display:grid;gap:8px}
+.ec-vs .erf-legal details{background:#fff;border:1px solid #e9e3f2;border-radius:12px}
+.ec-vs .erf-legal summary{cursor:pointer;list-style:none;padding:12px 14px;font-weight:800;font-size:14px;color:#211936}
+.ec-vs .erf-legal summary::-webkit-details-marker{display:none}
+.ec-vs .erf-legal .erf-lt{padding:0 14px 14px;font-size:13px;line-height:1.6;color:#4b4558}
+.ec-vs .erf-legal .erf-lt p{margin:0 0 8px}
+.ec-vs .erf-links{text-align:center;font-size:12.5px;color:#6a6478;margin:0 0 6px}
+
+@media (min-width:750px){
+.ec-vs .w{max-width:760px}
+.ec-vs .hero h1{font-size:40px}
+.ec-vs .hero .sub{font-size:18px}
+.ec-vs .t2{font-size:30px}
+.ec-vs .grid2{grid-template-columns:1fr 1fr}
+.ec-vs .months{grid-template-columns:repeat(4,1fr)}
+.ec-vs .m .e{font-size:30px}
+.ec-vs .m b{font-size:14px}
+.ec-vs .m span{font-size:12.5px}
+.ec-vs .buy .box{max-width:560px;margin:0 auto;padding:26px 26px 22px}
+.ec-vs .buy h2{font-size:27px}
+.ec-vs .heroimg{max-width:400px}
+.ec-vs .m1{grid-template-columns:340px 1fr;gap:26px}
+.ec-vs .steps3{grid-template-columns:repeat(3,1fr)}
+.ec-vs .steps3 div{padding:58px 14px 14px}
+.ec-vs .top{font-size:14.5px}
+}
+@media (max-width:380px){.ec-vs .hero h1{font-size:25px}.ec-vs .months{grid-template-columns:repeat(2,1fr)}.ec-vs .lv b{font-size:12px}.ec-vs .btn{font-size:16.5px}.ec-vs .olist{grid-template-columns:1fr}}
+</style>
+
+<div class="ec-vs">
+
+<div class="top">🔥 Einführungspreis für neue Club-Mitglieder: <b>6,90&nbsp;€/Monat</b> · nur noch <b class="ec-mm">15</b>:<b class="ec-ss">00</b> Minuten gesichert</div>
+
+<section class="hero">
+<div class="w">
+<span class="pill">Erfinder-Club · Jeden Monat neu</span>
+<h1>Schluss mit <span class="emo">„Mir ist langweilig!“</span>: Jeden Monat <span class="num">8–10 neue Erfindungen</span> für dein Kind – ganz ohne Bildschirm</h1>
+<p class="sub">Werde Teil des <b>Erfinder-Clubs</b>: Jeden Monat ein frisches Paket mit saisonalen Erfindungen, einer Challenge mit Diplom, einem Aktivitäten-Kalender und neuen Labor-Spielen. <b>Für nur 6,90&nbsp;€ im Monat – jederzeit kündbar.</b></p>
+<p class="hprice">Nur <b>6,90&nbsp;€</b> / Monat · weniger als 23 Cent pro Tag</p>
+<a class="btn" href="https://pay.hotmart.com/E108967380I?off=zhgma2fx">JETZT DEM ERFINDER-CLUB BEITRETEN →<small>Jeden Monat neue Erfindungen – ab heute</small></a>
+<div class="safe"><span>🔒 Sichere Zahlung</span><span>✅ Jederzeit kündbar</span><span>🛡️ 15 Tage Garantie</span></div>
+<div class="heroimg"><img src="https://agulhaepano.github.io/erfinder-de/images/cover-16-club.jpg" alt="Erfinder-Club Monatspaket 1: Winter-Erfinder"></div>
+<div class="badges"><span>📱 App auf Computer, Tablet &amp; Handy</span><span>🖨️ PDFs zum Ausdrucken</span><span>👧 Für Kinder von 5–12 Jahren</span><span>🏠 Mit Material von zu Hause</span></div>
+</div>
+</section>
+
+<section class="alt">
+<div class="w">
+<h2 class="t2">Kennst du <em>diese Momente</em>?</h2>
+<p class="lead">Es ist kalt, es ist früh dunkel – und die Kinder wissen nicht, was sie tun sollen.</p>
+<div class="prob">
+<div><b>„Mir ist laaangweilig!“</b> – und zwei Minuten später hängt dein Kind wieder am Tablet oder Handy.</div>
+<div><b>Neues Spielzeug, kurzer Spaß:</b> Nach ein paar Tagen liegt es in der Ecke, und du hast wieder Geld ausgegeben.</div>
+<div><b>Ideen suchen kostet Zeit:</b> Beschäftigungsideen im Internet zusammensuchen, Material besorgen, alles vorbereiten – wer hat dafür jeden Tag Zeit?</div>
+<div><b>Streit um die Bildschirmzeit:</b> Du möchtest, dass dein Kind kreativ spielt – aber ohne fertige Alternative endet es oft im Streit.</div>
+</div>
+<div class="quote">Das Problem ist nicht dein Kind. Es fehlt einfach jeden Monat frischer Nachschub an Ideen, die wirklich Spaß machen.</div>
+</div>
+</section>
+
+<section>
+<div class="w">
+<h2 class="t2">Die Lösung: der <em>Erfinder-Club</em></h2>
+<div class="txt">
+<p>Stell dir vor: <b>Jeden Monat kommt ein neues Paket</b> mit einem eigenen Thema, neuen Erfindungen und einer neuen Mission. Dein Kind öffnet es, sucht sich ein Projekt aus – und schon wird gebaut, getestet, gelacht und gestaunt.</p>
+<p>Alles ist fertig vorbereitet: Materialliste, Schritt-für-Schritt-Anleitung, die Wissenschaft dahinter, Kalender und Diplom. <b>Du musst nichts planen</b> – und dein Kind hat jeden Monat einen Grund, das Tablet liegen zu lassen.</p>
+<p>Und weil es ein Level-System mit Diplomen gibt, bleibt die Motivation nicht nur ein paar Tage, sondern <b>Monat für Monat</b> erhalten.</p>
+</div>
+<div class="solimg"><img src="https://agulhaepano.github.io/erfinder-de/images/hero-padre-hijo-robot.webp" alt="Vater und Kind bauen gemeinsam eine Erfindung" loading="lazy"></div>
+<div class="ctawrap"><a class="btn" href="https://pay.hotmart.com/E108967380I?off=zhgma2fx">JETZT DEM ERFINDER-CLUB BEITRETEN →<small>Jetzt Mitglied werden – 6,90&nbsp;€/Monat</small></a><div class="safe"><span>🔒 Sichere Zahlung</span><span>✅ Jederzeit kündbar</span><span>🛡️ 15 Tage Garantie</span></div></div>
+</div>
+</section>
+
+<section class="alt">
+<div class="w">
+<h2 class="t2">Das bekommt dein Kind <em>jeden Monat</em></h2>
+<p class="lead">Alles fertig vorbereitet – du öffnest einfach das neue Paket und los geht's.</p>
+<div class="grid grid2">
+<div class="card"><div class="ic">🛠️</div><div><h3>8–10 neue Erfindungen</h3><p>Jeden Monat ein neues Paket mit Projekten zum Bauen, Testen und Staunen – mit Karton, Klopapierrollen, Flaschen und allem, was zu Hause herumliegt.</p></div></div>
+<div class="card"><div class="ic">🎃</div><div><h3>Saisonales Monatsthema</h3><p>Winter, Fasching, Ostern, Sommer, Halloween, Weihnachten und mehr – die Projekte passen immer zur Jahreszeit und machen jedes Mal Lust auf Neues.</p></div></div>
+<div class="card"><div class="ic">🏅</div><div><h3>Monats-Challenge + Erfinder-Diplom</h3><p>Eine besondere Mission pro Monat: eine eigene Erfindung planen, bauen, testen und vorstellen. Wer sie meistert, bekommt ein „Erfinder-Diplom“ zum Ausdrucken.</p></div></div>
+<div class="card"><div class="ic">📈</div><div><h3>Level-System &amp; Club-Pass</h3><p>Vom Lehrling über den Tüftler bis zum Meister-Erfinder: Dein Kind sammelt Sterne im Club-Pass und steigt sichtbar auf – das motiviert ungemein.</p></div></div>
+<div class="card"><div class="ic">📅</div><div><h3>Aktivitäten-Kalender</h3><p>Für jeden Tag des Monats eine kleine Idee. So gibt es auch an ganz normalen Tagen immer etwas zu tun – ohne Bildschirm.</p></div></div>
+<div class="card"><div class="ic">🧩</div><div><h3>Neue Labor-Spiele-Level</h3><p>Jeden Monat kommen neue Level für die Labor-Spiele dazu: Rätsel und Knobelaufgaben, die Konzentration und logisches Denken trainieren.</p></div></div>
+<div class="card"><div class="ic">📓</div><div><h3>Erfinder-Tagebuch</h3><p>Dein Kind schreibt auf, was es vermutet, was passiert ist und was es verbessern will – so denkt es mit jeder Erfindung mehr wie ein echter Erfinder.</p></div></div>
+<div class="card"><div class="ic">📱</div><div><h3>App + PDFs</h3><p>Jedes Monatspaket findest du in der Mitglieder-App, nutzbar auf Computer, Tablet und Handy. Die PDFs kannst du ausdrucken, bemalen und beschriften.</p></div></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="w">
+<h2 class="t2">Vorschau: <em>Monat 1 – Winter-Erfinder</em></h2>
+<p class="lead">Mit diesem Paket startet dein Kind im Erfinder-Club.</p>
+<div class="m1">
+<div class="cov"><img src="https://agulhaepano.github.io/erfinder-de/images/cover-16-club.jpg" alt="Cover Monat 1: Winter-Erfinder" loading="lazy"></div>
+<div>
+<p class="txt" style="margin-bottom:12px">Im Winter ist es draußen kalt und früh dunkel – genau richtig, um drinnen und draußen zu forschen! <b>9 Winter-Erfindungen</b> warten im ersten Monat:</p>
+<ul class="olist">
+<li><span>1</span>Eisblumen am Fenster</li>
+<li><span>2</span>Schneeflocken-Fänger</li>
+<li><span>3</span>Schneemann-Wurfspiel</li>
+<li><span>4</span>Unsichtbare Geheimschrift mit Zitronensaft</li>
+<li><span>5</span>Handwärmer aus Reis</li>
+<li><span>6</span>Schneeflocken-Mobile im Gleichgewicht</li>
+<li><span>7</span>Die Wärme-Rettung für den Eiswürfel</li>
+<li><span>8</span>Knisternde Winter-Geräusche-Maschine</li>
+<li class="full"><span>9</span>Polarlicht im Glas</li>
+<li class="full">🥉 <b>Monats-Challenge:</b> Erfinde ein Winter-Spiel für die ganze Familie</li>
+<li class="full">📅 <b>Januar-Kalender:</b> jeden Tag eine kleine Idee + Club-Pass, Tagebuch &amp; Diplom „Lehrling“</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="alt">
+<div class="w">
+<h2 class="t2">12 Monate, <em>12 Themen</em></h2>
+<p class="lead">Über 100 neue Erfindungen im Jahr – immer passend zur Jahreszeit.</p>
+<div class="months">
+<div class="m mnow"><div class="e">❄️</div><b>Januar</b><span>Winter-Erfinder</span></div>
+<div class="m"><div class="e">🎭</div><b>Februar</b><span>Fasching &amp; Masken</span></div>
+<div class="m"><div class="e">🌷</div><b>März</b><span>Frühlings-Erfinder</span></div>
+<div class="m"><div class="e">🐣</div><b>April</b><span>Oster-Labor</span></div>
+<div class="m"><div class="e">🌱</div><b>Mai</b><span>Natur &amp; Garten</span></div>
+<div class="m"><div class="e">☀️</div><b>Juni</b><span>Sommer-Erfindungen</span></div>
+<div class="m"><div class="e">💧</div><b>Juli</b><span>Wasser-Labor</span></div>
+<div class="m"><div class="e">🏖️</div><b>August</b><span>Ferien-Abenteuer</span></div>
+<div class="m"><div class="e">🍂</div><b>September</b><span>Herbst-Werkstatt</span></div>
+<div class="m"><div class="e">🎃</div><b>Oktober</b><span>Halloween-Labor</span></div>
+<div class="m"><div class="e">🕯️</div><b>November</b><span>Licht &amp; Laternen</span></div>
+<div class="m"><div class="e">🎄</div><b>Dezember</b><span>Weihnachts-Werkstatt</span></div>
+</div>
+<div class="ctawrap"><a class="btn" href="https://pay.hotmart.com/E108967380I?off=zhgma2fx">JETZT DEM ERFINDER-CLUB BEITRETEN →<small>Das ganze Jahr neue Erfindungen</small></a><div class="safe"><span>🔒 Sichere Zahlung</span><span>✅ Jederzeit kündbar</span><span>🛡️ 15 Tage Garantie</span></div></div>
+</div>
+</section>
+
+<section>
+<div class="w">
+<h2 class="t2">So einfach <em>funktioniert es</em></h2>
+<div class="steps3">
+<div><b>Beitreten</b>Klicke auf den Button und schließe die Anmeldung sicher über Hotmart ab.</div>
+<div><b>Zugang per E-Mail</b>Du bekommst sofort deine Zugangsdaten zur Mitglieder-App und zu den PDFs.</div>
+<div><b>Jeden Monat neu</b>Jeden Monat steht das neue Paket bereit – dein Kind baut, sammelt Sterne und steigt auf.</div>
+</div>
+</div>
+</section>
+
+<section class="buy" id="ec-kauf-1">
+<div class="w">
+<div class="box">
+<div class="hd">
+<span class="tag">🔥 Einführungspreis</span>
+<p class="club" style="margin-top:10px">ERFINDER-CLUB · MONATLICHES ABO</p>
+<h2>Sichere dir jetzt den Erfinder-Club für nur 6,90&nbsp;€ im Monat</h2>
+<img class="pic" src="https://agulhaepano.github.io/erfinder-de/images/cover-16-club.jpg" alt="Erfinder-Club Monat 1: Winter-Erfinder" loading="lazy">
+</div>
+<ul class="inc">
+<li>Jeden Monat <b>8–10 neue Erfindungen</b> mit saisonalem Thema</li>
+<li>Monats-Challenge + <b>Erfinder-Diplom</b> zum Ausdrucken</li>
+<li>Level-System: Lehrling → Tüftler → Meister-Erfinder</li>
+<li>Aktivitäten-Kalender für jeden Monat</li>
+<li>Neue Level für die <b>Labor-Spiele</b></li>
+<li>Alles in der Mitglieder-App (Computer, Tablet, Handy) + PDFs</li>
+</ul>
+<div class="price">
+<div class="lbl">Dein Club-Preis</div>
+<div class="big">6,90&nbsp;€ <small>/ Monat</small></div>
+<div class="mw">inkl. MwSt. · jederzeit kündbar · kein Mindestvertrag</div>
+</div>
+<div class="timer">⏳ Einführungspreis nur noch gesichert für <b class="ec-mm">15</b>:<b class="ec-ss">00</b></div>
+<a class="btn" href="https://pay.hotmart.com/E108967380I?off=zhgma2fx">JETZT DEM ERFINDER-CLUB BEITRETEN →<small>Sofort-Zugang zum ersten Monatspaket</small></a>
+<div class="safe"><span>🔒 Sichere Zahlung</span><span>✅ Jederzeit kündbar</span><span>🛡️ 15 Tage Garantie</span></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="w">
+<h2 class="t2">Vom Lehrling zum <em>Meister-Erfinder</em></h2>
+<p class="lead">Ein Ziel vor Augen – Monat für Monat.</p>
+<div class="lv">
+<div><div class="e">🥉</div><b>Lehrling</b><small>Monat 1 · Start</small></div>
+<div><div class="e">🥈</div><b>Tüftler</b><small>Monat 2–3</small></div>
+<div><div class="e">🥇</div><b>Meister-Erfinder</b><small>ab Monat 4</small></div>
+</div>
+<div class="dipl"><img src="https://agulhaepano.github.io/erfinder-de/images/seite-09.webp" alt="Erfinder-Diplom zum Ausdrucken" loading="lazy"><p><b>Das Erfinder-Diplom</b> wird ausgedruckt, mit Namen beschriftet und stolz an die Kinderzimmertür gehängt. Für Kinder ist das ein riesiger Moment – und ein Grund, beim nächsten Monat unbedingt wieder dabei zu sein.</p></div>
+</div>
+</section>
+
+<section class="alt">
+<div class="w">
+<h2 class="t2">Für wen ist der <em>Erfinder-Club</em>?</h2>
+<ul class="checks">
+<li><b>Für Eltern von Kindern zwischen 5 und 12 Jahren,</b> die weniger Bildschirmzeit und mehr kreatives Spielen möchten. Jüngere bauen gemeinsam mit einem Erwachsenen, ältere meistens allein.</li>
+<li><b>Für Familien,</b> die an kalten, dunklen Wintertagen, an Regentagen und in den Ferien eine fertige Beschäftigung suchen.</li>
+<li><b>Für Eltern ohne Zeit zum Planen:</b> Materialliste, Anleitung, Kalender und Challenge sind jeden Monat fertig vorbereitet.</li>
+<li><b>Für alle, die ihr Kind fördern möchten:</b> Konzentration, Feinmotorik, Kreativität und logisches Denken – ganz nebenbei beim Spielen.</li>
+<li><b>Für Familien, die schon die Erfinder-Werkstatt kennen,</b> und für alle, die einfach mit neuen Erfindungen starten möchten.</li>
+</ul>
+</div>
+</section>
+
+<section>
+<div class="w">
+<h2 class="t2">Warum Eltern den <em>Erfinder-Club</em> lieben</h2>
+<ul class="checks">
+<li><b>Weniger Bildschirmzeit:</b> Statt Tablet gibt es jeden Monat etwas Neues zum Anfassen, Bauen und Ausprobieren.</li>
+<li><b>Keine Vorbereitung:</b> Materialliste, Anleitung und Kalender sind fertig – du musst nichts planen oder suchen.</li>
+<li><b>Kein Extra-Einkauf:</b> Die Projekte nutzen Dinge, die ihr sowieso zu Hause habt.</li>
+<li><b>Gemeinsame Zeit:</b> Bauen, testen, lachen – Familienzeit, die wirklich Spaß macht.</li>
+<li><b>Volle Flexibilität:</b> Monatlich kündbar – ohne Mindestlaufzeit.</li>
+</ul>
+</div>
+</section>
+
+<section class="alt">
+<div class="w">
+<h2 class="t2">Weniger als <em>ein einziges Spielzeug</em></h2>
+<p class="lead">Und trotzdem jeden Monat neue Beschäftigung.</p>
+<div class="cmp">
+<div class="row"><span>🧸 Ein Spielzeug im Laden</span><span>ca. 15–25&nbsp;€</span></div>
+<div class="row"><span>📦 Ein Bastelset</span><span>ca. 10–20&nbsp;€</span></div>
+<div class="row"><span>🎮 Ein Monat Spiele-App</span><span>ca. 5–10&nbsp;€</span></div>
+<div class="row hl"><span>🛠️ Erfinder-Club – jeden Monat neu</span><span>6,90&nbsp;€</span></div>
+</div>
+<p class="anchor">Für weniger als ein Bastelset bekommt dein Kind <b>jeden Monat 8–10 neue Erfindungen</b>, eine Challenge, ein Diplom, einen Kalender und neue Spiele-Level. Das sind <b>weniger als 23 Cent pro Tag</b>. Und wenn es nicht mehr passt, kündigst du einfach.</p>
+</div>
+</section>
+
+<section class="buy" id="ec-kauf-2">
+<div class="w">
+<div class="box">
+<div class="hd">
+<span class="tag">⭐ Beliebt bei Familien</span>
+<p class="club" style="margin-top:10px">ERFINDER-CLUB · MONATLICHES ABO</p>
+<h2>Ja, mein Kind soll jeden Monat neue Erfindungen bekommen!</h2>
+<img class="pic" src="https://agulhaepano.github.io/erfinder-de/images/cover-16-club.jpg" alt="Erfinder-Club Monat 1: Winter-Erfinder" loading="lazy">
+</div>
+<ul class="inc">
+<li>Jeden Monat <b>8–10 neue Erfindungen</b> mit saisonalem Thema</li>
+<li>Monats-Challenge + <b>Erfinder-Diplom</b> zum Ausdrucken</li>
+<li>Level-System: Lehrling → Tüftler → Meister-Erfinder</li>
+<li>Aktivitäten-Kalender für jeden Monat</li>
+<li>Neue Level für die <b>Labor-Spiele</b></li>
+<li>Alles in der Mitglieder-App (Computer, Tablet, Handy) + PDFs</li>
+</ul>
+<div class="price">
+<div class="lbl">Dein Club-Preis</div>
+<div class="big">6,90&nbsp;€ <small>/ Monat</small></div>
+<div class="mw">inkl. MwSt. · jederzeit kündbar · kein Mindestvertrag</div>
+</div>
+<div class="timer">⏳ Einführungspreis nur noch gesichert für <b class="ec-mm">15</b>:<b class="ec-ss">00</b></div>
+<a class="btn" href="https://pay.hotmart.com/E108967380I?off=zhgma2fx">JETZT DEM ERFINDER-CLUB BEITRETEN →<small>Sofort-Zugang zum ersten Monatspaket</small></a>
+<div class="safe"><span>🔒 Sichere Zahlung</span><span>✅ Jederzeit kündbar</span><span>🛡️ 15 Tage Garantie</span></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="w">
+<h2 class="t2">Ganz ohne <em>Risiko</em> ausprobieren</h2>
+<div class="guar"><div class="seal"><b>15</b><small>TAGE</small></div><div><h3>15 Tage Geld-zurück-Garantie</h3><p>Teste den Erfinder-Club in Ruhe. Wenn er nicht zu euch passt, bekommst du dein Geld innerhalb von 15 Tagen zurück – ganz unkompliziert über Hotmart.</p></div></div>
+<ul class="checks" style="margin-top:12px">
+<li><b>Jederzeit kündbar:</b> Kein Mindestvertrag, keine versteckten Kosten.</li>
+<li><b>Keine Einrichtungsgebühr:</b> Du zahlst nur 6,90&nbsp;€ pro Monat, inkl. MwSt.</li>
+<li><b>Sofort verfügbar:</b> Das erste Monatspaket ist direkt nach der Anmeldung da.</li>
+</ul>
+</div>
+</section>
+
+<section class="alt">
+<div class="w">
+<h2 class="t2">Häufige <em>Fragen</em></h2>
+<div class="faq">
+<details open><summary>Wie bekomme ich die neuen Pakete?</summary><p>Nach der Anmeldung bekommst du deine Zugangsdaten per E-Mail. Jeden Monat findest du das neue Paket in der Mitglieder-App (nutzbar auf Computer, Tablet und Handy) und als PDF zum Ausdrucken.</p></details>
+<details><summary>Für welches Alter ist der Erfinder-Club?</summary><p>Für Kinder von 5 bis 12 Jahren. Jüngere Kinder basteln gemeinsam mit einem Erwachsenen, ältere Kinder arbeiten meistens selbstständig.</p></details>
+<details><summary>Brauche ich die Erfinder-Werkstatt, um mitzumachen?</summary><p>Nein. Der Erfinder-Club funktioniert auch allein. Wer die Erfinder-Werkstatt schon hat, bekommt mit dem Club einfach jeden Monat neuen Nachschub.</p></details>
+<details><summary>Muss ich spezielles Material kaufen?</summary><p>Nein. Die Projekte nutzen Alltagsmaterial wie Karton, Papierrollen, Flaschen, Becher und Klebeband. Jedes Paket enthält eine Liste für die „Erfinder-Kiste“.</p></details>
+<details><summary>Was kostet der Erfinder-Club?</summary><p>6,90&nbsp;€ pro Monat, inkl. MwSt. Es gibt keine Einrichtungsgebühr und keine versteckten Kosten.</p></details>
+<details><summary>Kann ich jederzeit kündigen?</summary><p>Ja. Das Abo ist monatlich und jederzeit kündbar, ohne Mindestlaufzeit. Die Kündigung ist direkt in deinem Hotmart-Konto möglich.</p></details>
+<details><summary>Wie funktioniert die Garantie?</summary><p>Du hast 15 Tage Zeit, den Erfinder-Club zu testen. Wenn er nicht zu euch passt, forderst du dein Geld innerhalb dieser Frist über Hotmart zurück.</p></details>
+<details><summary>Ist die Zahlung sicher?</summary><p>Ja. Die Zahlung wird sicher über Hotmart abgewickelt. Dort siehst du alle verfügbaren Zahlungsarten.</p></details>
+</div>
+</div>
+</section>
+
+<section class="buy" id="ec-kauf-3">
+<div class="w">
+<div class="box">
+<div class="hd">
+<span class="tag">⏳ Einführungspreis läuft ab</span>
+<p class="club" style="margin-top:10px">ERFINDER-CLUB · MONATLICHES ABO</p>
+<h2>Letzte Chance: Hol dir den Erfinder-Club für 6,90&nbsp;€ im Monat</h2>
+<img class="pic" src="https://agulhaepano.github.io/erfinder-de/images/cover-16-club.jpg" alt="Erfinder-Club Monat 1: Winter-Erfinder" loading="lazy">
+</div>
+<ul class="inc">
+<li>Jeden Monat <b>8–10 neue Erfindungen</b> mit saisonalem Thema</li>
+<li>Monats-Challenge + <b>Erfinder-Diplom</b> zum Ausdrucken</li>
+<li>Level-System: Lehrling → Tüftler → Meister-Erfinder</li>
+<li>Aktivitäten-Kalender für jeden Monat</li>
+<li>Neue Level für die <b>Labor-Spiele</b></li>
+<li>Alles in der Mitglieder-App (Computer, Tablet, Handy) + PDFs</li>
+</ul>
+<div class="price">
+<div class="lbl">Dein Club-Preis</div>
+<div class="big">6,90&nbsp;€ <small>/ Monat</small></div>
+<div class="mw">inkl. MwSt. · jederzeit kündbar · kein Mindestvertrag</div>
+</div>
+<div class="timer">⏳ Einführungspreis nur noch gesichert für <b class="ec-mm">15</b>:<b class="ec-ss">00</b></div>
+<a class="btn" href="https://pay.hotmart.com/E108967380I?off=zhgma2fx">JETZT DEM ERFINDER-CLUB BEITRETEN →<small>Sofort-Zugang zum ersten Monatspaket</small></a>
+<div class="safe"><span>🔒 Sichere Zahlung</span><span>✅ Jederzeit kündbar</span><span>🛡️ 15 Tage Garantie</span></div>
+</div>
+</div>
+</section>
+
+<p class="pie">© 2026 [Firmenname] · Digitales Produkt · Die Bilder dienen der Veranschaulichung</p>
+
+<div class="erf-legal">
+<p class="erf-links">Impressum · Datenschutz · AGB · Widerrufsbelehrung</p>
+<details><summary>Impressum</summary><div class="erf-lt">
+<p><b>Angaben gemäß § 5 DDG</b></p>
+<p>[Firmenname]<br>[Adresse]<br>[PLZ Ort, Land]</p>
+<p>Vertreten durch: [Vertretungsberechtigt]</p>
+<p>Kontakt: E-Mail: [E-Mail]</p>
+<p>Umsatzsteuer-ID: [USt-IdNr., falls vorhanden]</p>
+<p>Plattform der EU-Kommission zur Online-Streitbeilegung: https://ec.europa.eu/consumers/odr. Wir sind nicht verpflichtet und nicht bereit, an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+</div></details>
+<details><summary>Datenschutzerklärung</summary><div class="erf-lt">
+<p><b>Verantwortlicher:</b> [Firmenname], [Adresse], [E-Mail].</p>
+<p>Wir verarbeiten personenbezogene Daten (z. B. Name, E-Mail-Adresse, Zahlungsdaten) nur, soweit dies zur Abwicklung deiner Bestellung und zur Bereitstellung des digitalen Produkts erforderlich ist (Art. 6 Abs. 1 lit. b DSGVO). Die Zahlung wird über unseren Zahlungsdienstleister [Name des Zahlungsanbieters] abgewickelt.</p>
+<p>Diese Seite kann Cookies und Analyse-/Marketing-Tools (z. B. Meta-Pixel) verwenden, sofern du eingewilligt hast (Art. 6 Abs. 1 lit. a DSGVO). Du kannst deine Einwilligung jederzeit widerrufen.</p>
+<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde. Kontakt: [E-Mail].</p>
+</div></details>
+<details><summary>AGB</summary><div class="erf-lt">
+<p><b>1. Geltungsbereich:</b> Diese AGB gelten für alle Bestellungen digitaler Produkte bei [Firmenname] über diese Website.</p>
+<p><b>2. Vertragsschluss:</b> Mit Klick auf den Bestellbutton im Checkout gibst du ein verbindliches Angebot ab. Der Vertrag kommt mit der Bestellbestätigung per E-Mail zustande.</p>
+<p><b>3. Preise:</b> Alle Preise sind Endpreise in Euro inkl. der gesetzlichen Mehrwertsteuer. Es fallen keine Versandkosten an, da das Produkt ausschließlich digital geliefert wird.</p>
+<p><b>4. Lieferung:</b> Der Zugang zur App (nutzbar auf Computer, Tablet und Handy) und zu den PDFs wird nach Zahlungseingang per E-Mail bereitgestellt. Beim Erfinder-Club wird jeden Monat ein neues Paket bereitgestellt.</p>
+<p><b>5. Nutzungsrecht:</b> Du erhältst ein einfaches, nicht übertragbares Nutzungsrecht für den privaten Gebrauch.</p>
+<p><b>6. Garantie:</b> Zusätzlich zu deinen gesetzlichen Rechten gewähren wir eine freiwillige 15-Tage-Geld-zurück-Garantie. Kontakt: [E-Mail].</p>
+</div></details>
+<details><summary>Widerrufsbelehrung</summary><div class="erf-lt">
+<p><b>Widerrufsrecht:</b> Du hast das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des Vertragsschlusses. Um dein Widerrufsrecht auszuüben, musst du uns ([Firmenname], [Adresse], [E-Mail]) mittels einer eindeutigen Erklärung (z. B. per E-Mail) über deinen Entschluss informieren.</p>
+<p><b>Folgen des Widerrufs:</b> Wenn du diesen Vertrag widerrufst, zahlen wir dir alle Zahlungen unverzüglich und spätestens binnen vierzehn Tagen zurück, über dasselbe Zahlungsmittel, das du bei der ursprünglichen Transaktion eingesetzt hast.</p>
+<p><b>Vorzeitiges Erlöschen bei digitalen Inhalten:</b> Das Widerrufsrecht erlischt, wenn wir mit der Ausführung des Vertrags (Bereitstellung des Downloads bzw. App-Zugangs) begonnen haben, nachdem du ausdrücklich zugestimmt hast, dass wir vor Ablauf der Widerrufsfrist mit der Ausführung beginnen, und du deine Kenntnis davon bestätigt hast, dass du durch deine Zustimmung dein Widerrufsrecht verlierst.</p>
+<p><b>Muster-Widerrufsformular:</b> An [Firmenname], [Adresse], [E-Mail]: Hiermit widerrufe(n) ich/wir den von mir/uns abgeschlossenen Vertrag über den Kauf folgender digitaler Inhalte: … / Bestellt am: … / Name: … / Anschrift: … / Datum: …</p>
+</div></details>
+</div>
+
+<div class="proof" id="ecVsProof" aria-live="polite"><img src="https://agulhaepano.github.io/erfinder-de/images/cover-16-club.jpg" alt=""><div><b id="ecVsProofT"></b><small id="ecVsProofH"></small></div><span class="ok">✓</span></div>
+
+<!-- EXIT-POPUP -->
+<div class="erf-modal" id="ecVsExit" role="dialog" aria-modal="true">
+<div class="erf-modal-box">
+<img src="https://agulhaepano.github.io/erfinder-de/images/cover-16-club.jpg" alt="Erfinder-Club">
+<h2>Warte! Nicht ohne dein erstes Monatspaket gehen 🎁</h2>
+<p>Sichere dir jetzt den <b>Erfinder-Club</b> zum Einführungspreis von <b>6,90&nbsp;€ im Monat</b> – mit 15 Tagen Garantie und jederzeit kündbar.</p>
+<a class="btn" href="https://pay.hotmart.com/E108967380I?off=zhgma2fx">JETZT DEM ERFINDER-CLUB BEITRETEN →<small>Winter-Erfinder: 9 Erfindungen + Diplom</small></a>
+<button type="button" id="ecVsExitNo">Nein, danke</button>
+</div>
+</div>
+
+<script>
+(function(){
+/* Countdown 15 Minuten (bleibt pro Sitzung erhalten) */
+var D=900,K='ec_vs_deadline',dl=0;
+try{dl=parseInt(sessionStorage.getItem(K)||'0',10);}catch(e){}
+if(!dl||dl<Date.now()){dl=Date.now()+D*1000;try{sessionStorage.setItem(K,String(dl));}catch(e){}}
+function tick(){var s=Math.max(0,Math.round((dl-Date.now())/1000));var m=Math.floor(s/60),r=s%60;
+var mm=document.querySelectorAll('.ec-vs .ec-mm'),ss=document.querySelectorAll('.ec-vs .ec-ss');
+for(var i=0;i<mm.length;i++){mm[i].textContent=(m<10?'0':'')+m;}
+for(var j=0;j<ss.length;j++){ss[j].textContent=(r<10?'0':'')+r;}}
+tick();setInterval(tick,1000);
+/* Social-Proof-Hinweise */
+var v=[["Familie Berger","München"],["Sandra","Köln"],["Familie Hoffmann","Hamburg"],["Melanie","Berlin"],["Thomas","Stuttgart"],["Julia","Leipzig"],["Familie Wagner","Frankfurt"],["Nina","Hannover"],["Markus","Dresden"],["Laura","Freiburg"]];
+var el=document.getElementById('ecVsProof'),t=document.getElementById('ecVsProofT'),h=document.getElementById('ecVsProofH');
+var modal=document.getElementById('ecVsExit');
+for(var i=v.length-1;i>0;i--){var q=Math.floor(Math.random()*(i+1)),x=v[i];v[i]=v[q];v[q]=x;}
+var k=0;
+function una(){if(modal&&modal.classList.contains('on'))return;var s=v[k%v.length];k++;t.textContent=s[0]+' aus '+s[1]+' ist dem Erfinder-Club beigetreten';h.textContent='vor '+(1+Math.floor(Math.random()*12))+' Minuten';el.classList.add('on');setTimeout(function(){el.classList.remove('on');},5500);}
+setTimeout(function(){una();setInterval(una,18000);},8000);
+/* Exit-Popup */
+if(modal){
+var KE='ec_vs_exit_shown',shown=false;
+try{shown=sessionStorage.getItem(KE)==='1';}catch(e){}
+function open(){if(shown)return;shown=true;try{sessionStorage.setItem(KE,'1');}catch(e){}el.classList.remove('on');modal.classList.add('on');}
+function close(){modal.classList.remove('on');}
+document.getElementById('ecVsExitNo').addEventListener('click',close);
+modal.addEventListener('click',function(e){if(e.target===modal)close();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+document.addEventListener('mouseout',function(e){if(!e.relatedTarget&&e.clientY<=5)open();});
+var lastY=window.scrollY,lastT=Date.now();
+window.addEventListener('scroll',function(){var y=window.scrollY,t=Date.now();if(y>800&&lastY-y>250&&t-lastT<300)open();lastY=y;lastT=t;},{passive:true});
+}
+})();
+</script>
+</div>
